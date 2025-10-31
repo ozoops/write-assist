@@ -1,0 +1,75 @@
+/* Streamlit 기본 스타일 오버라이드 */
+html, body, [class^="css"] {
+    font-size: 0.92rem;
+}
+.stRadio label, .stSelectbox label {
+    font-size: 0.92rem;
+}
+
+/* 배경 이미지 스타일 (assets/background.jpg 파일 경로 기준) */
+.stApp {
+    background-image: linear-gradient(rgba(14,16,24,0.35), rgba(14,16,24,0.35)), url("data:image/jpeg;base64, [BASE64_PLACEHOLDER]");
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    color: #f4f6fb;
+}
+
+/* 다크 모드 스타일 유지 */
+.stApp .block-container, section[data-testid="stSidebar"] > div:first-child {
+    border-radius: 18px;
+    box-shadow: 0 35px 70px rgba(8, 12, 20, 0.28);
+    backdrop-filter: blur(8px);
+    background: rgba(12, 20, 36, 0.25); /* 다크 배경 */
+}
+.stTextArea textarea {
+    font-size: 0.92rem;
+    color: #f4f6fb;
+    background: rgba(255, 255, 255, 0.08);
+}
+.stButton button {
+    font-size: 0.92rem;
+    color: #f4f6fb;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+.stButton button:hover {
+    background: rgba(255, 255, 255, 0.15);
+}
+.stMetric label, .stCaption, .stSuccess, .stWarning, .stInfo, .stMarkdown p, .stSelectbox span {
+    color: #f4f6fb !important;
+}
+.stSelectbox div[data-baseweb="select"] > div {
+    background: rgba(255, 255, 255, 0.1);
+    color: #f4f6fb;
+}
+.stSelectbox svg {
+    color: #f4f6fb !important;
+}
+
+/* 제목 및 부제목 색상/크기 조정 */
+.stApp h1 {
+    font-size: 2.15rem;
+    color: #f7f8ff;
+    letter-spacing: -0.015em;
+}
+.stApp h2 {
+    font-size: 1.45rem;
+    color: #d2dcff;
+}
+.stApp h3 {
+    font-size: 1.18rem;
+    color: #b9c7ff;
+}
+.stApp h4, .stApp .stSubheader {
+    font-size: 1.04rem;
+    color: #a5badd;
+}
+
+.stApp h2 + p,
+.stApp h3 + p,
+.stApp h4 + p {
+    color: #e7ecf9;
+}
+
+/* 라이트 모드 폴백 (이전에 텍스트로 보였던 부분)은 제거 */
